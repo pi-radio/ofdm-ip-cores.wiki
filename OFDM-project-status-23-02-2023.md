@@ -27,6 +27,7 @@ Initial tests have been performed and received signals have been observed and sy
 
 # Next steps
 
+* **Arbitrary packet lengths** : As of now only packet lengths below the transfer size of the DMA buffer can be served by the driver. This means no fragmentation can take place also. Extending the driver to support arbitrary lengths will require extra processing and state keeping.
 * **Retransmissions**: Implemenation varies from protocol to protocol. Need to decide on the specifics.
 * **CSMA/CA** : Implementation details can also vary. Need to decide on the specifics
 * **High order modulations** : Until now only BPSK has been fully tested on the whole design. The code base for the rest of the modulations exist but needs to be tested. Also the demodulation process for QAM16 and above needs to be decided.
