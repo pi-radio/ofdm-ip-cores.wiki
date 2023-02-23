@@ -1,13 +1,15 @@
 # Project status as of 23/02/2023
 ## FPGA Firmware
 * **OFDM Framer**: The core functions properly*. Supporting modulations BPSK, QPSK, QAM16, QAM64,QAM256. Properly tested only BPSK.
-* **IFFT**: After the latest refactoring core seems to work properly.
-* **FFT** : Core functions properly
-* **Correlator** : Core also refactored recently and working properly
-* **Synchronizer** : Core refactored recently and working properly
+* **IFFT**: After the latest refactoring core seems to work properly*.
+* **FFT** : Core functions properly*.
+* **Correlator** : Core also refactored recently and working properly*.
+* **Synchronizer** : Core refactored recently and working properly*.
 * **Pilot/Zero Subcarrier remover** : Core seems to work ok but will be eventually replaced by Jared's equalizer.
-* **Demodulator** : Core working properly. At the time supports BPSK, QPSK, QAM16 but only fully tested for BPSK and partially for QPSK.
-* **Energy Estimator** : The core that calculates the magnitude squared of the time samples at the receiver. Working properly.
+* **Demodulator** : Core working properly*. At the time supports BPSK, QPSK, QAM16 but only fully tested for BPSK and partially for QPSK.
+* **Energy Estimator** : The core that calculates the magnitude squared of the time samples at the receiver. Working properly*.
+
+*Until proven otherwise
 
 ## Driver
 
